@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and internal Lovable/Supabase routes
+Disallow: /lovable-uploads/
+Disallow: /_next/
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://www.woodstoneroofing.com/sitemap.xml
